@@ -1,0 +1,15 @@
+:root{
+  --font-main: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  --bg-page: #f6f5f7;
+  --card-bg: #ffffff;
+  --muted: #8d8d8d;
+  --primary: #ff2c86;       
+  --accent: #ff6e90;        
+  --badge-pale: #ffdfe8;    
+  --border-gray: #e6e6e6;
+  --box-border: #f1c7d4;    
+  --radius: 8px;
+  --shadow: 0 6px 18px rgba(0,0,0,0.08);
+  --pill-height: 28px;
+  --small: 13px;
+}

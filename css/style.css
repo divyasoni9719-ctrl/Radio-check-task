@@ -1,0 +1,180 @@
+/* Base */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:var(--font-main);
+  background:var(--bg-page);
+  color:#111;
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:36px 20px;
+}
+.real-radio {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #f2b9c6; /* light pink border */
+  border-radius: 50%;
+  display: inline-grid;
+  place-content: center;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+.real-radio::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: 0.15s ease;
+  background-color: #ff2c86; /* inner pink fill */
+}
+
+.real-radio:checked {
+  border-color: #ff2c86; /* stronger border when active */
+}
+
+.real-radio:checked::before {
+  transform: scale(1);
+}
+
+/* Page container */
+.page{width:100%;max-width:520px}
+.card-wrap{
+  background:var(--card-bg);
+  padding:28px 32px 36px;
+  border-radius:10px;
+  box-shadow:var(--shadow);
+  position:relative;
+}
+
+/* Title */
+.title{
+  text-align:center;
+  font-weight:700;
+  color:var(--primary);
+  font-size:20px;
+  margin-bottom:18px;
+}
+.subtitle{display:block;font-size:12px;color:#7b47d1;margin-top:6px}
+
+/* Cards */
+.cards{display:flex;flex-direction:column;gap:18px;margin-top:8px}
+
+/* Each card */
+.card{
+  border:1px solid var(--border-gray);
+  padding:12px 14px;
+  border-radius:8px;
+  background:#fff;
+  position:relative;
+  transition:all 200ms ease;
+  cursor:pointer;
+  overflow:visible;
+}
+
+/* When card is active */
+.card.active{
+  border:2px solid var(--box-border);
+  background:var(--badge-pale);
+  padding:14px;
+}
+
+/* Most popular card special */
+.popular-card{ /* keeps same base */
+  /* leave base border; if active, will pick up .active rules */
+}
+.popular-pill{
+  position:absolute;
+  right:12px;
+  top:-12px;
+  height:var(--pill-height);
+  line-height:var(--pill-height);
+  background:var(--primary);
+  color:#fff;
+  padding:0 12px;
+  border-radius:6px;
+  font-weight:700;
+  font-size:13px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Card content layout */
+.card-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+
+/* Left side */
+
+.card input.plan-radio{ display:none; }
+
+/* Title and badge */
+.card-title{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}
+.badge.small{
+  background:#ff9fcb;color:#fff;padding:4px 8px;border-radius:6px;font-size:12px;font-weight:700;
+}
+
+/* muted text */
+.muted{font-size:13px;color:var(--muted);margin-top:4px}
+
+/* Right side prices */
+.card-right{text-align:right;min-width:120px}
+.price{font-weight:700;font-size:16px}
+.cut{font-size:13px;color:#bdbdbd;text-decoration:line-through;margin-top:6px}
+
+/* DETAILS (variants) - visible only when active */
+.details{margin-top:12px;display:none}
+.card.active .details{display:block}
+
+/* Variant rows */
+.variant-row{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.variant-label{width:30px;color:#555;font-weight:600}
+.select{padding:7px 8px;border-radius:6px;border:1px solid #cfcfcf;background:#fff}
+.select.size{width:40%}
+.select.color{width:52%}
+
+/* For collapsed cards show only compact layout */
+.card:not(.active){
+  padding-top:10px;
+  padding-bottom:10px;
+}
+.card:not(.active) .details{display:none}
+
+/* Summary and button */
+.summary{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+.free{color:var(--primary);font-weight:700}
+.total{font-weight:700}
+
+/* Add to cart */
+.btn.add-cart{
+  display:block;
+  width:100%;
+  margin-top:14px;
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  padding:12px;
+  border-radius:8px;
+  font-weight:600;
+  cursor:pointer;
+  box-shadow:0 6px 12px rgba(255,110,144,0.12);
+}
+.btn.add-cart:active{transform:translateY(1px)}
+
+/* Powered text */
+.powered{text-align:right;color:#b1a7d1;font-size:12px;margin-top:10px}
+
+/* Responsive */
+@media (max-width:420px){
+  .page{padding:0 12px}
+  .card-wrap{padding:20px}
+  .card-right{min-width:90px}
+  .popular-pill{right:8px}
+}

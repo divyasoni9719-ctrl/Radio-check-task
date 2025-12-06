@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BOGO Offer — Figma Conversion</title>
+
+  <!-- Inter font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/variable.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card-wrap" aria-label="Product offer">
+
+      <h2 class="title">YAY! It's BOGO <span class="subtitle">RaulMera</span></h2>
+
+      <!-- Cards container -->
+      <div class="cards">
+
+        <!-- 1 Unit -->
+        <label class="card item" data-price="10" data-rows="1">
+          <input type="radio" name="plan" class="real-radio" />
+          <div class="card-inner">
+            <div class="card-left">
+              <div class="radio-dot" aria-hidden="true"></div>
+              <div>
+                <div class="card-title">
+                  <span class="unit">1 Unit</span>
+                  <span class="badge small">10% Off</span>
+                </div>
+                <div class="muted">Standard Price</div>
+              </div>
+            </div>
+
+            <div class="card-right">
+              <div class="price">$10.00 USD</div>
+              <div class="cut">$24.00 USD</div>
+            </div>
+          </div>
+
+          <!-- Expanded details (only visible when .active) -->
+          <div class="details">
+            <div class="variant-row">
+              <span class="variant-label">#1</span>
+              <select class="select size">
+                <option>S</option><option>M</option><option>L</option>
+              </select>
+              <select class="select color">
+                <option>Black</option><option>White</option><option>Red</option>
+              </select>
+            </div>
+          </div>
+        </label>
+
+        <!-- 2 Unit (Most Popular) -->
+        <label class="card item popular-card active" data-price="18" data-rows="2">
+           <input type="radio" name="plan" class="real-radio" checked />
+          <!-- "MOST POPULAR" pill -->
+          <div class="popular-pill">MOST POPULAR</div>
+
+          <div class="card-inner">
+            <div class="card-left">
+              <div>
+                <div class="card-title">
+                  <span class="unit">2 Unit</span>
+                  <span class="badge small">20% Off</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-right">
+              <div class="price">$18.00 USD</div>
+              <div class="cut">$24.00 USD</div>
+            </div>
+          </div>
+
+          <div class="details">
+            <div class="variant-row">
+              <span class="variant-label">#1</span>
+              <select class="select size">
+                <option>S</option><option>M</option><option>L</option>
+              </select>
+              <select class="select color">
+                <option>Black</option><option>White</option><option>Red</option>
+              </select>
+            </div>
+
+            <div class="variant-row">
+              <span class="variant-label">#2</span>
+              <select class="select size">
+                <option>S</option><option>M</option><option>L</option>
+              </select>
+              <select class="select color">
+                <option>Colour</option><option>Black</option><option>Blue</option>
+              </select>
+            </div>
+          </div>
+        </label>
+
+        <!-- 3 Unit -->
+        <label class="card item" data-price="24" data-rows="3">
+          <input type="radio" name="plan" class="real-radio" />
+          <div class="card-inner">
+            <div class="card-left">
+              <div class="radio-dot" aria-hidden="true"></div>
+              <div>
+                <div class="card-title">
+                  <span class="unit">3 Unit</span>
+                  <span class="badge small">30% Off</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-right">
+              <div class="price">$24.00 USD</div>
+              <div class="cut">$24.00 USD</div>
+            </div>
+          </div>
+
+          <div class="details">
+            <div class="variant-row">
+              <span class="variant-label">#1</span>
+              <select class="select size">
+                <option>S</option><option>M</option><option>L</option>
+              </select>
+              <select class="select color">
+                <option>Black</option><option>White</option><option>Red</option>
+              </select>
+            </div>
+
+            <div class="variant-row">
+              <span class="variant-label">#2</span>
+              <select class="select size">
+                <option>S</option><option>M</option><option>L</option>
+              </select>
+              <select class="select color">
+                <option>Colour</option><option>Black</option><option>Blue</option>
+              </select>
+            </div>
+
+            <div class="variant-row">
+              <span class="variant-label">#3</span>
+              <select class="select size">
+                <option>S</option><option>M</option><option>L</option>
+              </select>
+              <select class="select color">
+                <option>Colour</option><option>Black</option><option>Blue</option>
+              </select>
+            </div>
+          </div>
+        </label>
+
+      </div> <!-- .cards -->
+
+      <div class="summary">
+        <div class="free">Free Delivery</div>
+        <div class="total">Total : <strong id="totalAmount">$18.00 USD</strong></div>
+      </div>
+
+      <button class="btn add-cart">+ Add to Cart</button>
+
+      <p class="powered">@ Powered by Pumper</p>
+    </section>
+  </main>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
